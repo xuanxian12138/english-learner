@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英文音译学习</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- 顶部导航 -->
+    <header class="header">
+      <div class="header__logo">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="#E8A0BF"/>
+          <path d="M6 10h20M6 16h20M6 22h14" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="24" cy="22" r="4" fill="#F9E4EF" stroke="#C47EA6" stroke-width="1.5"/>
+        </svg>
+        <span class="logo-text">英文音译学习</span>
+      </div>
+      <nav class="header__nav">
+        <button class="nav-btn nav-btn--active" data-tab="phonetics">
+          <span class="nav-btn__icon">🔤</span>
+          <span class="nav-btn__label">音标</span>
+        </button>
+        <button class="nav-btn" data-tab="words">
+          <span class="nav-btn__icon">📝</span>
+          <span class="nav-btn__label">单词</span>
+        </button>
+        <button class="nav-btn" data-tab="quotes">
+          <span class="nav-btn__icon">💬</span>
+          <span class="nav-btn__label">名言</span>
+        </button>
+        <button class="nav-btn" data-tab="history">
+          <span class="nav-btn__icon">📋</span>
+          <span class="nav-btn__label">历史</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="main">
+      <!-- 音标学习 -->
+      <section class="tab-content tab-content--active" id="tab-phonetics">
+        <div class="phonetics-container" id="phonetics-container"></div>
+      </section>
+
+      <!-- 单词学习 -->
+      <section class="tab-content" id="tab-words">
+        <div class="word-container" id="word-container">
+          <div class="word-card" id="word-card">
+            <button class="word-card__word" id="word-text">Click to learn</button>
+            <p class="word-card__phonetic" id="word-phonetic">/klɪk tə lɜːn/</p>
+            <p class="word-card__translation"><span class="word-card__pos" id="word-pos"></span> <span id="word-translation">点击学习</span></p>
+          </div>
+          <div class="word-actions">
+            <button class="btn btn--primary" id="word-btn-next">
+              <span>➡️</span> 下一个
+            </button>
+            <button class="btn btn--accent" id="word-btn-save">
+              <span>⭐</span> 收藏
+            </button>
+          </div>
+        </div>
+      </section>
+
+                  <!-- 名人名言 -->
+      <section class="tab-content" id="tab-quotes">
+        <div class="quote-container" id="quote-container">
+          <div class="quote-card">
+            <p class="quote-card__text" id="quote-text">"The only way to do great work is to love what you do."</p>
+            <p class="quote-card__author" id="quote-author">— Steve Jobs</p>
+            <p class="quote-card__phonetic" id="quote-phonetic">/ðə ˈəʊnli weɪ tə duː ɡreɪt wɜːk ɪz tə lʌv wɒt juː duː/</p>
+            <p class="quote-card__translation" id="quote-translation">成就伟业的唯一途径是热爱你所做的事。</p>
+          </div>
+          <div class="quote-actions">
+            <button class="btn btn--primary" id="quote-btn-speak">
+              <span>🔊</span> 播放
+            </button>
+            <button class="btn btn--primary" id="quote-btn-next">
+              <span>➡️</span> 下一个
+            </button>
+            <button class="btn btn--accent" id="quote-btn-save">
+              <span>⭐</span> 收藏
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 历史记录 -->
+      <section class="tab-content" id="tab-history">
+        <div class="history-container" id="history-container">
+          <div class="history-toolbar">
+            <input type="text" class="history-search" id="history-search" placeholder="搜索历史记录...">
+            <button class="btn btn--danger" id="history-btn-clear">🗑️ 清空</button>
+          </div>
+          <div class="history-list" id="history-list">
+            <div class="history-empty">
+              <svg width="100" height="100" viewBox="0 0 100 100" fill="none" class="history-empty__illustration">
+                <circle cx="50" cy="50" r="45" fill="#F9E4EF" stroke="#E8A0BF" stroke-width="2"/>
+                <text x="50" y="45" text-anchor="middle" font-size="24">🐱</text>
+                <text x="50" y="70" text-anchor="middle" font-size="10" fill="#C47EA6">暂无记录</text>
+              </svg>
+              <p class="history-empty__text">还没有学习记录，快去学习吧！</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 学习猫咪 -->
+  <circle cx="100" cy="100" r="90" fill="#F9E4EF" stroke="#E8A0BF" stroke-width="3"/>
+  <!-- 书本 -->
+  <rect x="55" y="80" width="60" height="40" rx="3" fill="#E8A0BF"/>
+  <line x1="85" y1="80" x2="85" y2="120" stroke="#C47EA6" stroke-width="2"/>
+  <rect x="65" y="90" width="15" height="6" rx="1" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="90" y="90" width="15" height="6" rx="1" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="65" y="100" width="15" height="6" rx="1" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="90" y="100" width="15" height="6" rx="1" fill="#FFFFFF" opacity="0.6"/>
+  <!-- 猫头 -->
+  <ellipse cx="100" cy="65" rx="25" ry="22" fill="#FFFFFF" stroke="#C47EA6" stroke-width="2"/>
+  <!-- 耳朵 -->
+  <polygon points="78,50 75,30 88,45" fill="#FFFFFF" stroke="#C47EA6" stroke-width="2"/>
+  <polygon points="122,50 125,30 112,45" fill="#FFFFFF" stroke="#C47EA6" stroke-width="2"/>
+  <polygon points="80,50 78,35 88,46" fill="#F9E4EF"/>
+  <polygon points="120,50 122,35 112,46" fill="#F9E4EF"/>
+  <!-- 眼睛 -->
+  <ellipse cx="91" cy="64" rx="4" ry="5" fill="#3D3D3D"/>
+  <ellipse cx="109" cy="64" rx="4" ry="5" fill="#3D3D3D"/>
+  <circle cx="92" cy="63" r="1.5" fill="#FFFFFF"/>
+  <circle cx="110" cy="63" r="1.5" fill="#FFFFFF"/>
+  <!-- 鼻子 -->
+  <ellipse cx="100" cy="70" rx="3" ry="2" fill="#E8A0BF"/>
+  <!-- 嘴 -->
+  <path d="M97 72 Q100 76 103 72" stroke="#C47EA6" stroke-width="1" fill="none"/>
+  <!-- 胡须 -->
+  <line x1="75" y1="68" x2="88" y2="70" stroke="#C47EA6" stroke-width="0.8"/>
+  <line x1="74" y1="72" x2="88" y2="72" stroke="#C47EA6" stroke-width="0.8"/>
+  <line x1="125" y1="68" x2="112" y2="70" stroke="#C47EA6" stroke-width="0.8"/>
+  <line x1="126" y1="72" x2="112" y2="72" stroke="#C47EA6" stroke-width="0.8"/>
+  <!-- 爪子 -->
+  <ellipse cx="75" cy="100" rx="8" ry="6" fill="#FFFFFF" stroke="#C47EA6" stroke-width="1.5"/>
+  <ellipse cx="125" cy="100" rx="8" ry="6" fill="#FFFFFF" stroke="#C47EA6" stroke-width="1.5"/>
+  <!-- 尾巴 -->
+  <path d="M125 110 Q140 105 135 95" stroke="#C47EA6" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 星星装饰 -->
+  <text x="30" y="40" font-size="14">✨</text>
+  <text x="155" y="35" font-size="12">🌸</text>
+  <text x="160" y="140" font-size="10">📚</text>
+  <text x="25" y="150" font-size="12">⭐</text>
+</svg>
